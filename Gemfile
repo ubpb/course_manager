@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "active_flag", "~> 2.0"
-gem "acts_as_list", "~> 1.1"
+gem "acts_as_list", "~> 1.2"
 gem "alma_api", "~> 2.0"
 gem "bootsnap", require: false
 gem "caxlsx_rails", "~> 0.7"
@@ -23,7 +23,7 @@ gem "solid_queue"
 gem "stimulus-rails"
 gem "strip_attributes", "~> 2.0"
 gem "turbo-rails"
-gem "view_component", "~> 4.0"
+gem "view_component", "~> 4.25"
 
 gem "inline_svg", "~> 1.10" # Must be after propshaft
 
